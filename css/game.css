@@ -904,6 +904,12 @@ body.talking .tabs { display: none; }
 .craft-tag.event { background: #ffe2c4; color: #9a4a00; }
 
 /* ---------- 보호자 · 리포트 · 쉬는 시간 ---------- */
+.install-box { margin: 16px 0; padding: 12px; border-radius: 16px; background: #eef9ef; border: 1px solid #cfe8d4; }
+.install-box h3 { margin: 0 0 8px; }
+.install-box p { margin: 6px 0; }
+.install-box .btn.primary { margin-top: 0; width: 100%; }
+.install-steps { margin: 0; padding-left: 22px; line-height: 1.7; }
+.install-done { font-weight: 700; color: var(--forest); }
 .parent-box { margin: 16px 0; padding: 12px; border-radius: 16px; background: #f1f6ff; border: 1px solid #d6e2f5; }
 .parent-box h3 { margin: 0 0 8px; }
 .parent-box .row { display: flex; gap: 8px; flex-wrap: wrap; }

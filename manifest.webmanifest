@@ -1,10 +1,19 @@
 {
+  "id": "./",
   "name": "한숲GO",
   "short_name": "한숲GO",
+  "description": "한숲시티 동네 지도를 산책하며 몬스터·곤충·동물·물고기를 모으는 게임",
+  "lang": "ko",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#eef6f0",
   "theme_color": "#2f6b4f",
-  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
 }
